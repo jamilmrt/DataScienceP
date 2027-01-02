@@ -8,3 +8,5 @@ nodemodules
 .ipynb_checkpoints
 videos
 audio
+.kilo
+__pycache__
